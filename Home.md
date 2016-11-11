@@ -18,8 +18,10 @@ rsyncだとゲスト側での修正がホストに反映されないが、
 
 ## Dependencies
 
-* Git Bash
-* Git LFS
+* [Git Bash](https://git-for-windows.github.io/)
+* [Git LFS](https://git-lfs.github.com/)
 * rsync
-* Vagrant
-* Virtualbox
+* [Vagrant](https://www.vagrantup.com/)
+* [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+
+### rsync
