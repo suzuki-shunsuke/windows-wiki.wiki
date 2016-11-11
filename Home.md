@@ -1,0 +1,20 @@
+Welcome to the windows-way wiki!
+
+## 前提
+
+エディタは好きなものを自由に使って良いものとする。
+Vagrant の Shared Folderにソースコードを置き、ホスト側のエディタで開発するものとする。
+ゲストのエディタを使って開発するような場合、特に難しいことはないのでここでは触れない。
+
+## Docker for Windows
+
+将来的には Vagrant を使わず、 Docker for Windows や Docker Toolbox などで構築することになるのかもしれないが、
+現状はVagrantのboxをチーム内で共有して開発するようにしている。
+
+## Share Folder
+
+標準の share folder だとパフォーマンスが出ない & WindowsだとLinuxのシンボリックリンクが扱えないのでとても面倒臭いので、
+rsync を使う。
+rsyncだとゲスト側での修正がホストに反映されないが、
+ホストのエディタを使って開発するような人ならゲスト側で編集したいということもないだろう。
+
