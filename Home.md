@@ -20,6 +20,7 @@ rsyncだとゲスト側での修正がホストに反映されないが、
 
 Windows上でターミナル環境をセットアップする方法として、MSYS 2 がおすすめである。
 パッケージマネージャとしてpacmanが使えるようになるのがとてもよい。
+sudo する必要はなさそう。
 
 ## Git
 
@@ -28,6 +29,13 @@ Windows上でターミナル環境をセットアップする方法として、M
 * MSYS 2 で `pacman -S git`
 * [公式サイト](https://git-scm.com/)からインストーラダウンロードしてインストール
 * [Git for Windows](https://git-for-windows.github.io/)
+
+MSYS 2 でインストールするのが一番オススメ。
+
+```
+$ pacman -S git
+```
+
 
 ## Git LFS
 
