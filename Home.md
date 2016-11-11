@@ -26,6 +26,6 @@ rsyncだとゲスト側での修正がホストに反映されないが、
 
 ### rsync
 
-http://msys2.github.io/
-http://qiita.com/hadakadenkyu/items/e5b4a9fbd510e12ab1ac
-http://camisoul.blogspot.jp/2015/10/msys2.html
+* http://msys2.github.io/
+* http://qiita.com/hadakadenkyu/items/e5b4a9fbd510e12ab1ac
+* http://camisoul.blogspot.jp/2015/10/msys2.html
