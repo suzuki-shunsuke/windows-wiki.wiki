@@ -16,6 +16,33 @@ rsync を使う。
 rsyncだとゲスト側での修正がホストに反映されないが、
 ホストのエディタを使って開発するような人ならゲスト側で編集したいということもないだろう。
 
+## MSYS 2
+
+Windows上でターミナル環境をセットアップする方法として、MSYS 2 がおすすめである。
+パッケージマネージャとしてpacmanが使えるようになるのがとてもよい。
+
+## Git
+
+幾つか方法がある
+
+* MSYS 2 で `pacman -S git`
+* [公式サイト](https://git-scm.com/)からインストーラダウンロードしてインストール
+* [Git for Windows](https://git-for-windows.github.io/)
+
+## Git LFS
+
+MSYS 2 の pacman だと git-lfsインストールできない?
+
+[公式サイト](https://git-lfs.github.com/) サイトからインストーラダウンロードしてインストール
+
+## 手順
+
+* Virtualboxをインストール
+* Vagrantをインストール
+* MSYS 2 をインストール
+* git をインストール
+*
+
 ## Dependencies
 
 * [Git Bash](https://git-for-windows.github.io/)
@@ -23,9 +50,10 @@ rsyncだとゲスト側での修正がホストに反映されないが、
 * rsync
 * [Vagrant](https://www.vagrantup.com/)
 * [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+* [MSYS 2](http://msys2.github.io/)
+  * [MSYS2における正しいパッケージの更新方法 | Qiita](http://qiita.com/k-takata/items/373ec7f23d5d7541f982)
+  * [MSYS2で快適なターミナル生活 | Qiita](http://qiita.com/Ted-HM/items/4f2feb9fdacb6c72083c)
+
+
 
 ### rsync
-
-* http://msys2.github.io/
-* http://qiita.com/hadakadenkyu/items/e5b4a9fbd510e12ab1ac
-* http://camisoul.blogspot.jp/2015/10/msys2.html
