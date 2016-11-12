@@ -21,3 +21,7 @@ AnsibleはWindowsをcontrol machineとしてはサポートしていない。
 ### pyenv使えない(多分)
 
 公式にはサポートしていないし、 buildに必要なものを pacmanでインストールできる気がしない。
+
+## vim のLua拡張が使えない
+
+これは [gvimインストール](https://www.kaoriya.net/software/vim/)すればよいか。
