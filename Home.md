@@ -9,9 +9,9 @@ Vagrant の Shared Folderにソースコードを置き、ホスト側のエデ�
 将来的には Vagrant を使わず、 Docker for Windows や Docker Toolbox などで構築することになるのかもしれないが、
 現状はVagrantのboxをチーム内で共有して開発するようにしている。
 
-## Shared Folder
+## Synced Folder
 
-標準の shared folder だとパフォーマンスが出ない & WindowsだとLinuxのシンボリックリンクが扱えないのでとても面倒臭いので、
+標準の synced folder だとパフォーマンスが出ない & WindowsだとLinuxのシンボリックリンクが扱えないのでとても面倒臭いので、
 rsync を使う。
 rsyncだとゲスト側での修正がホストに反映されないが、
 ホストのエディタを使って開発するような人ならゲスト側で編集したいということもないだろう。
@@ -30,22 +30,6 @@ sudo する必要はなさそう。
 
 ## Git
 
-幾つか方法がある
-
-* MSYS 2 で `pacman -S git`
-* [公式サイト](https://git-scm.com/)からインストーラダウンロードしてインストール
-* [Git for Windows](https://git-for-windows.github.io/)
-
-MSYS 2 でインストールするのが一番オススメ。
-
-```
-$ pacman -S git
-```
-
-
-## Git LFS
-
-MSYS 2 の pacman だと git-lfsインストールできない?
 
 [公式サイト](https://git-lfs.github.com/) サイトからインストーラダウンロードしてインストール
 
@@ -54,20 +38,9 @@ MSYS 2 の pacman だと git-lfsインストールできない?
 * Virtualboxをインストール
 * Vagrantをインストール
 * MSYS 2 をインストール
-* git をインストール
-*
-
-## Dependencies
-
-* [Git Bash](https://git-for-windows.github.io/)
-* [Git LFS](https://git-lfs.github.com/)
-* rsync
-* [Vagrant](https://www.vagrantup.com/)
-* [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
-* [MSYS 2](http://msys2.github.io/)
-  * [MSYS2における正しいパッケージの更新方法 | Qiita](http://qiita.com/k-takata/items/373ec7f23d5d7541f982)
-  * [MSYS2で快適なターミナル生活 | Qiita](http://qiita.com/Ted-HM/items/4f2feb9fdacb6c72083c)
-
-
-
-### rsync
+* Git for Windows をインストール
+* Git LFS をインストール
+* 必要ならGit Clientをインストール。GUIを使いたいならSourceTree辺りか？
+* rsync, openssh, vim をpacmanでインストール
+* .bash_profileを編集してPATHを通す
+  Git Bash で `echo $PATH` して MSYS2 のshell起動して.bash_profileにPATHを追加
