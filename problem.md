@@ -17,3 +17,7 @@ $ pip install --upgrade pip
 ### Ansible が使えない
 
 AnsibleはWindowsをcontrol machineとしてはサポートしていない。
+
+### pyenv使えない(多分)
+
+公式にはサポートしていないし、 buildに必要なものを pacmanでインストールできる気がしない。
