@@ -30,8 +30,20 @@ sudo する必要はなさそう。
 
 ## Git
 
-
 [公式サイト](https://git-lfs.github.com/) サイトからインストーラダウンロードしてインストール
+
+## ジャンクションの作成
+
+Windowsではシンボリックリンクは管理者権限がないと作れないので、
+代わりにジャンクションを作る。その代わり、ジャンクションはファイルには使えない。
+
+ここではDownloadsディレクトリへのジャンクションを作成する
+
+MSYS2ではなく、コマンドプロンプトを起動して
+
+```
+$ mklink /J C:\msys64\home\{ユーザ名}\Downloads C:\Users\{ユーザ名}\Downloads
+```
 
 ## 手順
 
@@ -41,6 +53,7 @@ sudo する必要はなさそう。
 * Git for Windows をインストール
 * Git LFS をインストール
 * 必要ならGit Clientをインストール。GUIを使いたいならSourceTree辺りか？
-* rsync, openssh, vim をpacmanでインストール
+* rsync, openssh, vim, tmux をpacmanでインストール
 * .bash_profileを編集してPATHを通す  
   Git Bash で `echo $PATH` して MSYS2 のshell起動して.bash_profileにPATHを追加
+* コマンドプロンプトでジャンクションの作成
