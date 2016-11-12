@@ -42,5 +42,5 @@ sudo する必要はなさそう。
 * Git LFS をインストール
 * 必要ならGit Clientをインストール。GUIを使いたいならSourceTree辺りか？
 * rsync, openssh, vim をpacmanでインストール
-* .bash_profileを編集してPATHを通す
+* .bash_profileを編集してPATHを通す  
   Git Bash で `echo $PATH` して MSYS2 のshell起動して.bash_profileにPATHを追加
