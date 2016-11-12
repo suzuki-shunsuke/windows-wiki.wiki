@@ -1,7 +1,7 @@
 ## 前提
 
 エディタは好きなものを自由に使って良いものとする。
-Vagrant の Shared Folderにソースコードを置き、ホスト側のエディタで開発するものとする。
+Vagrant の Synced Folderにソースコードを置き、ホスト側のエディタで開発するものとする。
 ゲストのエディタを使って開発するような場合、特に難しいことはないのでここでは触れない。
 
 ## Docker for Windows
@@ -47,13 +47,20 @@ $ mklink /J C:\msys64\home\{ユーザ名}\Downloads C:\Users\{ユーザ名}\Down
 
 ## 手順
 
-* Virtualboxをインストール
-* Vagrantをインストール
-* MSYS 2 をインストール
-* Git for Windows をインストール
-* Git LFS をインストール
-* 必要ならGit Clientをインストール。GUIを使いたいならSourceTree辺りか？
-* rsync, openssh, vim, tmux をpacmanでインストール
-* .bash_profileを編集してPATHを通す  
-  Git Bash で `echo $PATH` して MSYS2 のshell起動して.bash_profileにPATHを追加
+* 公式のインストーラで各種インストール
+  * Virtualbox
+  * Vagrant
+  * MSYS 2
+  * Git for Windows
+  * Git LFS
+  * 必要ならGUIのGit Client。SourceTree辺りか？
+* MSYS2 のpacman でインストール
+  * rsync
+  * openssh
+  * vim
+  * tmux
+* .bash_profileを編集して vagrant へのPATHを通す
 * コマンドプロンプトでジャンクションの作成
+* MSYS2のターミナルを2つ起動
+  * 片方で vagrant rsync-auto を実行
+  * もう片方で vagrant sshしてアプリケーションを起動
