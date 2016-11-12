@@ -24,4 +24,9 @@ AnsibleはWindowsをcontrol machineとしてはサポートしていない。
 
 ## vim のLua拡張が使えない
 
+```
+$ pacman -S vim
+```
+
+でインストールしたvimはpython拡張は有効だったけど、lua拡張は有効じゃなかった。
 これは [gvimインストール](https://www.kaoriya.net/software/vim/)すればよいか。
